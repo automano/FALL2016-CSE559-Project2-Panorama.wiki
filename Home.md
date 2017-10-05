@@ -20,17 +20,17 @@ Then call functions Calibration and Recomp.corners, I can get the more precise f
 
 The result data after calibration are
 
-Focal Length: fc = [ 951.53505 1084.73918 ] uncertainty [ 14.62528 17.53058 ]
+`Focal Length: fc = [ 951.53505 1084.73918 ] uncertainty [ 14.62528 17.53058 ]`
 
-Principal point: cc = [ 376.22201 176.93848 ] ? [ 23.84237 34.71087 ]
+`Principal point: cc = [ 376.22201 176.93848 ] ? [ 23.84237 34.71087 ]`
 
-Skew: alpha_c = [ 0.00000 ] ? [ 0.00000 ] => angle of pixel axes = 90.00000 uncertainty 0.00000 degrees
+`Skew: alpha_c = [ 0.00000 ] ? [ 0.00000 ] => angle of pixel axes = 90.00000 uncertainty 0.00000 degrees`
 
-Distortion: kc = [ -0.26251 0.50053 -0.01008 0.00897 0.00000 ] uncertainty [ 0.14172 1.32070 0.00634 0.00706 0.00000 ]
+`Distortion: kc = [ -0.26251 0.50053 -0.01008 0.00897 0.00000 ] uncertainty [ 0.14172 1.32070 0.00634 0.00706 0.00000 ]`
 
-Pixel error: err = [ 0.94628 0.67602 ]
+`Pixel error: err = [ 0.94628 0.67602 ]`
 
-Image size: 640*480
+`Image size: 640*4`80
 2. Implementation Detail
 
 (1) I use SIFT features because this algorithm is much more robust than other algorithms. But the features matcher I use is ratio feature matching I implemented in Project1.
