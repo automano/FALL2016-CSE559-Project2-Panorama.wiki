@@ -4,7 +4,7 @@
 
 ### 1. Preparation Work
 
-The very first job is to compute focal length. I use Jean-yves' Calibration Toolbox and follow those steps in its guidance.
+The very first job is to compute focal length. I use Jean-Yves' Calibration Toolbox and follow those steps in its guidance.
 
 I take 16 photos for the checkboard pattern from 16 different angles.
 ![image001](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image001.jpg)
@@ -45,23 +45,23 @@ Extra Credit: This is the comparison between images with distortion and without 
 
 Before radial distortion correction
 
-After distortion correction
-After ridial distortion correction
+![EAlibwithdistortion](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/EAlibwithdistortion.png)
+After radial distortion correction
 
-Before distortion correction
+![Brookingswithoutdistortion](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/Brookingswithoutdistortion.png)
 Before radial distortion correction
 
-After distortion correction
-After ridial distortion correction
+![Brookingswithdistortion](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/Brookingswithdistortion.png)
+After radial distortion correction
 
 (3) Then I implement FeatureAlign.cpp to compute the alignment of two images. AlignPair takes two feature sets, f1 and f2, the list of feature matches obtained from the SIFT features, a motion model, and estimates and inter-image transform matrix M. For this project, the motion model is only translation which just has two degrees of freedom. AlignPair uses RANSAC (RAndom SAmpling Consensus) to pull out a minimal set of feature matches, estimates the corresponding motion and then invokes countInliers to count how many of the feature matches agree with the current motion estimate. After repeated trials, the motion estimate with the largest number of inliers is used to compute a least squares estimate for the motion, which is then returned in the motion estimate M. CountInliers computes the number of matches that have a distance below RANSACthresh is computed. It also returns a list of inlier match ids. LeastSquaresFit computes a least squares estimate for the translation using all of the matches previously estimated as inliers. It returns the resulting translation estimate in the last column of M. 
 
 Below is the comparison of my pairlist of Yosemite images set with the project2's example pairlist. The translations in X direction and Y direction are very similar. So, FeatureAlign.cpp can successfully compute the alignment of two images.
 
-mypairlist 
+![mypairlist](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/mypairlist.jpg)
 My pairlist
 
-projectpairlist 
+![pairlist4](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/pairlist4.jpg)
 Eaxmple pairlist
 (4) To Stitch and crop the resulting aligned images. Firstly, I compute the final stitched image size and absolute displacements in the panorama. Then, I resample each image to its final location and blend it with its neighbors. My algorithm will only blend in the seam of each image pair and keep other parts remain. It means I only use Alpha Blending. My panoramas are a little bit blur and still have ghost. Maybe, in the future, I will try some advanced blending schemes, like pyramid blending or Laplace blending. 
 The results will demonstrate in the last part of this report, including example test-sets and my own images.
