@@ -1,10 +1,10 @@
-Project 2: Panorama Mosaic Stitching
+# Project 2: Panorama Mosaic Stitching
 
-By Zhening Li 445612 
+## By Zhening Li 445612 
 
-at 2016-10-05
+## at 2016-10-05
 
-1. Preparaion Work
+### 1. Preparaion Work
 
 The very first job is to compute focal length. I use Jean-yves' Calibration Toolbox and follow those steps in its guidance.
 
