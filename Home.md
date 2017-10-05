@@ -32,7 +32,7 @@ The result data after calibration are
 
 `Image size: 640*480`
 
-2. Implementation Detail
+### 2. Implementation Detail
 
 (1) I use SIFT features because this algorithm is much more robust than other algorithms. But the features matcher I use is ratio feature matching I implemented in Project1.
 
@@ -68,10 +68,11 @@ My pairlist
 ![pairlist4](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/pairlist4.jpg)
 
 Eaxmple pairlist
+
 (4) To Stitch and crop the resulting aligned images. Firstly, I compute the final stitched image size and absolute displacements in the panorama. Then, I resample each image to its final location and blend it with its neighbors. My algorithm will only blend in the seam of each image pair and keep other parts remain. It means I only use Alpha Blending. My panoramas are a little bit blur and still have ghost. Maybe, in the future, I will try some advanced blending schemes, like pyramid blending or Laplace blending. 
 The results will demonstrate in the last part of this report, including example test-sets and my own images.
 
-3. Panorama
+### 3. Panorama
 
 (1) Yosemite
 ![yosemiteExample](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/yosemiteExample.jpg)
