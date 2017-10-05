@@ -30,7 +30,8 @@ The result data after calibration are
 
 `Pixel error: err = [ 0.94628 0.67602 ]`
 
-`Image size: 640*4`80
+`Image size: 640*480`
+
 2. Implementation Detail
 
 (1) I use SIFT features because this algorithm is much more robust than other algorithms. But the features matcher I use is ratio feature matching I implemented in Project1.
