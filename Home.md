@@ -8,11 +8,15 @@ The very first job is to compute focal length. I use Jean-yves' Calibration Tool
 
 I take 16 photos for the checkboard pattern from 16 different angles.
 ![image001](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image001.jpg)
+
 Then extract the grid corner. I set (Wintx, Winty) to (5,5), and size dx is 30mm, also, dy is 30mm. One of 16 results is shown below.
 ![image002](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image002.jpg)
 ![image003](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image003.jpg)
+
 Then call functions Calibration and Recomp.corners, I can get the more precise focal length. I use this f as focal length and do distortion correction with coefficients k1 and k2. 
-calib1	calib2	calib3
+![image004](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image004.jpg)
+![image005](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image005.jpg)
+![image006](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image006.jpg)
 
 The result data after calibration are
 
