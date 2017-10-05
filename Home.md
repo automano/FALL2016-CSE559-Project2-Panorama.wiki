@@ -1,19 +1,17 @@
 # Project 2: Panorama Mosaic Stitching
 
-## By Zhening Li 445612 
+## By Zhening Li 445612 at 2016-10-05
 
-## at 2016-10-05
-
-### 1. Preparaion Work
+### 1. Preparation Work
 
 The very first job is to compute focal length. I use Jean-yves' Calibration Toolbox and follow those steps in its guidance.
 
-I take 16 photos for the cheakboard pattern from 16 different angles.
-
-cheackbox
+I take 16 photos for the checkboard pattern from 16 different angles.
+![image001](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image001.jpg)
+checkbox
 Then extract the grid corner. I set (Wintx, Winty) to (5,5), and size dx is 30mm, also, dy is 30mm. One of 16 results is shown below.
 corner1	corner1
-Then call functions Calibration and Recomp.corners, I can get more precise focal length. I use this f as focal length and do distortion correction with coefficients k1 and k2. 
+Then call functions Calibration and Recomp.corners, I can get the more precise focal length. I use this f as focal length and do distortion correction with coefficients k1 and k2. 
 calib1	calib2	calib3
 
 The result data after calibration are
