@@ -41,7 +41,8 @@ The result data after calibration are
 ![camera05-3](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/05-cameras-3.jpg)
 
 Extra Credit: This is the comparison between images with distortion and without distortion. The first photo is taken inside East Asian library. The second photo is Brookings Hall. We can tell WarpSpherical.cpp works pretty well.
-Before distortion correction
+![Alibwithoutdistortion](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/EAlibwithoutdistortion.png)
+
 Before radial distortion correction
 
 After distortion correction
