@@ -37,7 +37,9 @@ The result data after calibration are
 (1) I use SIFT features because this algorithm is much more robust than other algorithms. But the features matcher I use is ratio feature matching I implemented in Project1.
 
 (2) I implement WarpSpherical.cpp by using the principle from our lecture. Convert the given spherical image coordinate into the corresponding planar image coordinate using the coordinate transformation equation from the lecture notes 06-1-stitching Page25 (Spherical Warping). Apply radial distortion using the equation from the lecture notes 05-cameras-3 Page50 (Modeling Radial Distortion).
-stitching	distortion
+![stitching](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/06-1-stitching.jpg)
+![camera05-3](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/05-cameras-3.jpg)
+
 Extra Credit: This is the comparison between images with distortion and without distortion. The first photo is taken inside East Asian library. The second photo is Brookings Hall. We can tell WarpSpherical.cpp works pretty well.
 Before distortion correction
 Before radial distortion correction
