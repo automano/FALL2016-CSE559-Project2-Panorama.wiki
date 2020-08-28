@@ -7,13 +7,16 @@
 The very first job is to compute focal length. I use Jean-Yves' Calibration Toolbox and follow those steps in its guidance.
 
 I take 16 photos for the checkboard pattern from 16 different angles.
+
 ![image001](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image001.jpg)
 
 Then extract the grid corner. I set (Wintx, Winty) to (5,5), and size dx is 30mm, also, dy is 30mm. One of 16 results is shown below.
+
 ![image002](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image002.jpg)
 ![image003](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image003.jpg)
 
 Then call functions Calibration and Recomp.corners, I can get the more precise focal length. I use this f as focal length and do distortion correction with coefficients k1 and k2. 
+
 ![image004](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image004.jpg)
 ![image005](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image005.jpg)
 ![image006](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/image006.jpg)
@@ -37,10 +40,12 @@ The result data after calibration are
 (1) I use SIFT features because this algorithm is much more robust than other algorithms. But the features matcher I use is ratio feature matching I implemented in Project1.
 
 (2) I implement WarpSpherical.cpp by using the principle from our lecture. Convert the given spherical image coordinate into the corresponding planar image coordinate using the coordinate transformation equation from the lecture notes 06-1-stitching Page25 (Spherical Warping). Apply radial distortion using the equation from the lecture notes 05-cameras-3 Page50 (Modeling Radial Distortion).
+
 ![stitching](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/06-1-stitching.jpg)
 ![camera05-3](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/05-cameras-3.jpg)
 
 Extra Credit: This is the comparison between images with distortion and without distortion. The first photo is taken inside East Asian library. The second photo is Brookings Hall. We can tell WarpSpherical.cpp works pretty well.
+
 ![Alibwithoutdistortion](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/EAlibwithoutdistortion.png)
 
 Before radial distortion correction
@@ -75,14 +80,17 @@ The results will demonstrate in the last part of this report, including example 
 ### 3. Panorama
 
 (1) Yosemite
+
 ![yosemiteExample](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/yosemiteExample.jpg)
 
 Yosemite panorama in test-sets
+
 ![yosemitePanorama](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/yosemitePanorama.jpg)
 
 Yosemite panorama using my algorithm
 
 (2) Compus
+
 ![campusExample](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/campusExample.jpg)
 
 Campus panorama in test-sets
@@ -92,9 +100,11 @@ Campus panorama in test-sets
 Campus panorama using my algorithm
 
 (3) East Asian Library (indoor view)
+
 ![EAlibPanorama](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/EAlibPanorama.jpg)
 
 (4) Brookings Hall (outdoor view)
+
 ![BrookingsPanorama](https://github.com/automano/FALL2016-CSE559-Project2-Panorama/blob/master/Artifact/images/BrookingsPanorama.jpg)
 
 
