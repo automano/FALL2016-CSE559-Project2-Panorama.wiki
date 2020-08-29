@@ -1,6 +1,4 @@
-# Project 2: Panorama Mosaic Stitching
-
-## By Zhening Li 445612 at 2016-10-05
+Panorama Mosaic Stitching
 
 ### 1. Preparation Work
 
